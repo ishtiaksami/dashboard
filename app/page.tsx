@@ -121,7 +121,7 @@ export default function DaffodilUniversityPortal() {
                   <img src="/desktop-m.png" alt="" />
                 </div>
                 <div className="md:hidden block">
-                  <img src="/phone-a.m" alt="" />
+                  <img src="/phone-m.png" alt="" />
                 </div>
               </div>
            
